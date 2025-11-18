@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>EFI - Redes | Salvador Sánchez</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;background:#f2f6fb;margin:0;padding:24px;color:#0b2447}
+    .card{background:white;border-radius:10px;padding:18px;box-shadow:0 6px 20px rgba(0,0,0,0.06);max-width:900px;margin:12px auto}
+    a.button{display:inline-block;padding:8px 12px;border-radius:8px;background:#0ea5a4;color:white;text-decoration:none;font-weight:600;margin-right:8px}
+    footer{font-size:13px;color:#6b7280;text-align:center;margin-top:16px}
+    pre{background:#f8fafc;padding:12px;border-radius:8px;overflow:auto}
+    .small{color:#4b5563;font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>EFI - Redes</h1>
+    <h3>{{ titulo }}</h3>
+
+    <p class="small">
+      Alumno: <strong>{{ alumno }}</strong><br/>
+      Profesor: <strong>{{ profesor }}</strong><br/>
+      Materia: <strong>{{ materia }}</strong>
+    </p>
+
+    <hr/>
+
+    <p>Este es un portafolio simple que muestra el proyecto y un link a un documento externo (Google Docs) donde vas a subir las fotos y la explicación completa.</p>
+
+    <p>
+      <a class="button" href="{{ google_doc_link }}" target="_blank" rel="noopener">Abrir Google Doc (mi documentación)</a>
+      <a class="button" href="/logs" style="background:#6366f1">Ver consola / actividad</a>
+      <a class="button" href="/status" style="background:#ef4444">Ver status JSON</a>
+    </p>
+
+    <h4>Servidor</h4>
+    <p class="small">
+      URL local (desde esta máquina): <code>{{ host_url }}</code><br/>
+      IP local (LAN): <code>http://{{ local_ip }}:4040/</code>
+    </p>
+
+  </div>
+
+  <footer>© 2025 - Salvador Sánchez | Instituto ITEC | EFI Redes</footer>
+</body>
+</html>
